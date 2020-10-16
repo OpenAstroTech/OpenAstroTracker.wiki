@@ -1,1 +1,1 @@
-Welcome to the OpenAstroTracker wiki!
+[OpenAstroTracker Wiki](https://wiki.openastrotech.com/wiki/OpenAstroTech)
